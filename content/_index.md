@@ -1,6 +1,6 @@
 +++
 title = "Timotheos Firestone"
-description = "Timotheos is passionate about ethical social systems, holistic sustainability, free and open source technologies, and stewardship of nature. He enjoys programming, writing, design and other creative ways to extend himself and effect positive change."
+description = "Timotheos is passionate about ethical social systems, holistic sustainability, free and open source technologies, and stewardship of nature. They enjoy programming, writing, design and other creative ways to extend themself and effect positive change."
 
 sort_by = "weight"
 weight = 0
