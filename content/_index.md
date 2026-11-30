@@ -22,7 +22,7 @@ It should help prove a mutualist socioeconomic system that works for planet and 
 
 My interests and projects include:
 
-{% gallery_item(title="Firestone Sanctuary", picture="Firestone Sanctuary grasshopper in marigold.jpg", emoji="🌱", permalink="http://sanctuary.eco") %}
+{% gallery_item(title="Firestone Sanctuary", picture="Firestone Sanctuary grasshopper in marigold.jpg", emoji="🌱") %}
 An intentional community and eco-sanctuary for both people and nature to regenerate, based in South East Queensland, Australia.
 {% end %}
 
