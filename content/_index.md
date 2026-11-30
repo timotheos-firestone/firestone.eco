@@ -30,7 +30,7 @@ An intentional community and eco-sanctuary for both people and nature to regener
 I enjoy spending time in nature, especially rainforests and beaches. Hiking, climbing and swimming are all very restorative!
 {% end %}
 
-{% gallery_item(title="Crafts and Arts", picture="balerion-ring.jpg" emoji="🎨") %}
+{% gallery_item(title="Crafts and Arts", picture="balerion-ring.jpg", emoji="🎨") %}
 Creative outlets such as crafts, arts, drawing, jewellery-making, welding, blacksmithing, photography and painting.
 {% end %}
 
