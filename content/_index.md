@@ -9,7 +9,9 @@ weight = 0
 [extra]
 +++
 
-My name is **Timotheos**. I am passionate about ethical social systems, holistic sustainability, free and open source technologies, and stewardship of nature. I enjoy programming, writing, design and other creative ways to extend myself and effect positive change.
+My name is **Timotheos**, but most friends call me **Moth** for short. Nice to meet you :)
+
+I am passionate about ethical social systems, holistic sustainability, free and open source technologies, and stewardship of nature. I enjoy programming, writing, design and other creative ways to extend myself and effect positive change.
 
 <!-- more -->
 
