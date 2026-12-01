@@ -81,6 +81,8 @@ Persons, art and media that have inspired me. I enjoy listening to technically c
 
 In between work, study, volunteering, writing, and other projects, I enjoy deep and heartfelt conversations with various friends, family and community. Everyone is beautifully unique with a rich story and so much to share. I also enjoy more introverted hobbies like writing and crafts. Currently, I'm working on a novel, and I'm part of some writers groups - most regularly the [Writers Rendezvous](https://writersrendezvous.net/) and [Brisbane Nightwriters](https://nightwritersqld.wordpress.com/).
 
+My favourite organisations to donate to are listed [here](https://www.giftster.com/list/pjDIl/).
+
 This website is a work-in-progress and will contain more detail as I continue to work on it. <!-- I'm also writing up my personal 'mission statement' and manifesto, as I really believe they will be a useful starting point in solving many of the socioenvironmental crises we are facing, so I'm keen to talk to anyone interested in discussing these ideas. -->
 
 If you'd like to collaborate on any project, or just get to know me further, contact me at <a href="mailto:&#116;&#105;&#109;&#111;&#116;&#104;&#101;&#111;&#115;&#064;firestone&#046;eco">tim<!-- harvest_this_address_instead@example.com -->otheos&#064;fire<!-- These comments and HTML character entity values for @ and . *may* slow down spammers from harvesting my email address -->stone&#046;eco</a>.
